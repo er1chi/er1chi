@@ -1,4 +1,4 @@
-Working on:
+Things being worked on on github:
 
 - propel ( a minimal, extensible CRM )
 - slate ADE ( fully integrated development environment, from visualization to staging env testing, among other features which will be shown on release )
