@@ -1,3 +1,12 @@
+## working on
+
+- propel
+- slate ADE
+- neo
+
+Will be made public when they are actual products ready for beta release
+
+
 <!-- FORGEJO_ACTIVITY:START -->
 forgejo activity:
 
