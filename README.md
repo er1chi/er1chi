@@ -2,7 +2,7 @@ Things being worked on on github:
 
 - propel ( a minimal, extensible CRM )
 - slate ADE ( fully integrated development environment, from visualization to staging env testing, among other features which will be shown on release )
-- neo ( tailscale/proxmox manager + production environment observability )
+- neo ( infra manager: tailscale/proxmox manager + production environment observability )
 - ordinare ( context + multiplayer )
 
 Will be made public when they are actual products ready for beta release. Slate will simply be OS, propel/neo/ordinare will have a wide range of options, from self-hosted to enterprise. 
